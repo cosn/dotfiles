@@ -51,13 +51,11 @@ deno
 depot
 direnv
 docker
-docker-completion
 docutils
 dolt
 dotenvx
 dotnet
-dotnet@9
-double-conversion
+dotnet@10
 dtc
 duckdb
 e1s
@@ -87,7 +85,6 @@ gastown
 gcc
 gdbm
 gdk-pixbuf
-gemini-cli
 gettext
 gflags
 ggml
@@ -224,7 +221,6 @@ llhttp
 llm
 llvm
 llvm@16
-llvm@22
 lpeg
 lua
 luajit
@@ -256,7 +252,6 @@ nettle
 ngrep
 nmap
 node
-node@22
 npth
 nspr
 nss
@@ -318,7 +313,7 @@ resend
 ripgrep
 rtmpdump
 rubberband
-rust
+rustup
 s2n
 s4cmd
 sd
