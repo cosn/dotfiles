@@ -131,7 +131,8 @@
     "depot@accrual-dev": true,
     "cc-plugin-you-should-know@builtin": false,
     "diagram-design@diagram-design": true,
-    "anatomy@anatomy": true
+    "anatomy@anatomy": true,
+    "swift-lsp@claude-plugins-official": true
   },
   "extraKnownMarketplaces": {
     "nx-claude-plugins": {
