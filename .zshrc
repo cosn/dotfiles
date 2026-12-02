@@ -258,6 +258,7 @@ _fzf_comprun() {
 # Accrual
 if [[ -d "$HOME/src/accrual" ]]; then
   export AWS_PROFILE=production
+  export AWS_CONFIG_FILE="$HOME/.aws/accrual-config"
   export ACCRUAL_ENGINEER=cos
   path+="$HOME/src/accrual/epsilon/0/infrastructure/scripts/bin"
 
@@ -266,6 +267,8 @@ if [[ -d "$HOME/src/accrual" ]]; then
   export TURBO_READONLY='true'
   export TURBO_TOKEN='readonly'
   export TURBO_CACHE='local:rw,remote:r'
+
+  eval "$(mise activate zsh)"
 fi
 
 #
