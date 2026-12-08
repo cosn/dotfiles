@@ -51,6 +51,9 @@ deno
 depot
 direnv
 docker
+docker-buildx
+docker-compose
+docker-credential-helper
 docutils
 dolt
 dotenvx
@@ -123,7 +126,6 @@ icann-rdap
 icu4c@75
 icu4c@76
 icu4c@77
-icu4c@78
 icu4c@79
 iftop
 imagemagick
@@ -236,6 +238,7 @@ markdownlint-cli
 mbedtls
 mbedtls@3
 merve
+mise
 mlx
 mlx-c
 mpdecimal
@@ -297,7 +300,6 @@ pycparser
 pydantic
 pyenv
 pygments
-pypy
 python-packaging
 python-setuptools
 python-tabulate
