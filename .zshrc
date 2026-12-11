@@ -261,6 +261,7 @@ if [[ -d "$HOME/src/accrual" ]]; then
   export AWS_CONFIG_FILE="$HOME/.aws/accrual-config"
   export ACCRUAL_ENGINEER=cos
   path+="$HOME/src/accrual/epsilon/0/infrastructure/scripts/bin"
+  path+="$HOME/.aim/bin"
 
   export TURBO_API='https://turbo.accrual.dev'
   export TURBO_TEAM=accrual
@@ -467,3 +468,4 @@ case ":$PATH:" in
   *) export PATH="$PNPM_HOME/bin:$PATH" ;;
 esac
 # pnpm end
+
