@@ -257,7 +257,7 @@ _fzf_comprun() {
 
 # Accrual
 if [[ -d "$HOME/src/accrual" ]]; then
-  export AWS_PROFILE=production
+  export AWS_PROFILE=production-admin
   export AWS_CONFIG_FILE="$HOME/.aws/accrual-config"
   export ACCRUAL_ENGINEER=cos
   path+="$HOME/src/accrual/epsilon/0/infrastructure/scripts/bin"
